@@ -1,0 +1,20 @@
+# Paper note: TRUSTMEM
+
+Archived from [`dev` at `fb57d48`](https://github.com/cercova-studios/swe-term/blob/fb57d489425e3680b27cda5b2c8521ff11d3cb57/docs/research/papers/model-dependent-harness/notes/2606.25161.md) under [#35](https://github.com/cercova-studios/swe-term/issues/35).
+
+Final disposition: experiment-candidate
+
+The abstract proposes a memory-transition verifier checking coverage,
+preservation, and faithfulness, then uses preference-guided learning for memory
+updates. The verifier provides the transferable mechanism; learned consolidation
+would confound a first local experiment.
+
+Transfer: freeze synthetic session fixtures with required, superseded,
+conflicting, and untrusted facts. Compare ordinary free-form compaction against
+mechanical protected-spine extraction plus a summary of the remainder. Score
+preservation before asking a model to continue a task.
+
+Sources: <https://huggingface.co/papers/2606.25161>,
+<https://arxiv.org/abs/2606.25161>.
+
+source-insights entry: `36f870f1135dd23f5f80c6eb` (general findings and cited evidence).

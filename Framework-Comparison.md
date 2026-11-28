@@ -97,5 +97,5 @@ explicit counter-argument, not a default override.
 When analysis docs disagree, default to:
 
 1. Root [`ARCHITECTURE.md`](https://github.com/cercova-studios/swe-term/blob/dev/ARCHITECTURE.md) for architecture truth
-2. [Delivery roadmap](https://github.com/cercova-studios/swe-term/blob/dev/docs/core/PLAN.md) for delivery sequencing
+2. [Delivery roadmap (#47)](https://github.com/cercova-studios/swe-term/issues/47) for delivery sequencing
 3. Deep-dive/critique docs for supporting evidence

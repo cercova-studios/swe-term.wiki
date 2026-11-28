@@ -1,0 +1,27 @@
+# Paper research
+
+Discovery packets from the [paper-discovery workflow](https://github.com/cercova-studios/swe-term/blob/dev/.agents/skills/swe-term-paper-discovery/SKILL.md).
+Each packet has a search plan, one note per paper, and a synthesis with the disposition.
+
+## Evidence-gated lifecycle claims
+
+- [Synthesis](https://github.com/cercova-studios/swe-term/wiki/Papers-evidence-gated-lifecycle-synthesis)
+- [Search plan](https://github.com/cercova-studios/swe-term/wiki/Papers-evidence-gated-lifecycle-search-plan)
+- [Note 2607-14890](https://github.com/cercova-studios/swe-term/wiki/Papers-evidence-gated-lifecycle-Note-2607-14890)
+
+## Model-dependent harness mechanisms
+
+- [Synthesis](https://github.com/cercova-studios/swe-term/wiki/Papers-model-dependent-harness-synthesis)
+- [Search plan](https://github.com/cercova-studios/swe-term/wiki/Papers-model-dependent-harness-search-plan)
+- [Note 2606-25161](https://github.com/cercova-studios/swe-term/wiki/Papers-model-dependent-harness-Note-2606-25161)
+- [Note 2607-02577](https://github.com/cercova-studios/swe-term/wiki/Papers-model-dependent-harness-Note-2607-02577)
+- [Note 2607-14167](https://github.com/cercova-studios/swe-term/wiki/Papers-model-dependent-harness-Note-2607-14167)
+- [Note 2608-01964](https://github.com/cercova-studios/swe-term/wiki/Papers-model-dependent-harness-Note-2608-01964)
+
+## Temporal journal monitoring
+
+- [Synthesis](https://github.com/cercova-studios/swe-term/wiki/Papers-temporal-journal-monitor-synthesis)
+- [Search plan](https://github.com/cercova-studios/swe-term/wiki/Papers-temporal-journal-monitor-search-plan)
+- [Note 2503-18666](https://github.com/cercova-studios/swe-term/wiki/Papers-temporal-journal-monitor-Note-2503-18666)
+- [Note 2504-11703](https://github.com/cercova-studios/swe-term/wiki/Papers-temporal-journal-monitor-Note-2504-11703)
+- [Note 2512-23738](https://github.com/cercova-studios/swe-term/wiki/Papers-temporal-journal-monitor-Note-2512-23738)

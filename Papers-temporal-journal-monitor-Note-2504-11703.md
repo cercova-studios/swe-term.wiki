@@ -1,0 +1,27 @@
+# Paper note: Progent
+
+Archived from [`dev` at `fb57d48`](https://github.com/cercova-studios/swe-term/blob/fb57d489425e3680b27cda5b2c8521ff11d3cb57/docs/research/papers/temporal-journal-monitor/notes/2504.11703.md) under [#35](https://github.com/cercova-studios/swe-term/issues/35).
+
+Final disposition: reference-only
+
+## Identity and source
+
+- arXiv ID and version: `2504.11703`; version not independently confirmed.
+- Hugging Face page: <https://huggingface.co/papers/2504.11703>
+- Original paper: <https://arxiv.org/abs/2504.11703>
+- Publication status and date checked: arXiv preprint, checked 2026-08-31.
+- Source path used: Hugging Face paper page.
+- source-insights entry: `198291affe55f45305d02b46` (claim, mechanism, evidence, and evaluator audit live there)
+
+## swe-term transfer
+
+The paper is a conceptual anchor for enforcing authorization outside the model.
+Its DSL and dynamic LLM-generated policies are excluded: swe-term’s first rules
+are repository-owned invariants, not runtime-authored policy text.
+
+## Disposition
+
+- [x] reference-only
+
+It supports the enforcement location but does not isolate a smaller experiment
+than the closed monitor already specified.
