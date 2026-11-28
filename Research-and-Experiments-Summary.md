@@ -130,6 +130,34 @@ edges would make everything reachable from everything — precisely what
 against file-scoped symbol ids. **This is a Slice 2 precondition: Phase 2's
 evidence does not transport to the engine until caller identity is fixed.**
 
+### Code search — `code-search-sqlite-vec-zod` (draft, 2026-11-28)
+
+**No result yet.** This is a draft `benchmark` spec, not evidence. It asks
+whether the `cercova-studios/sqlite-vec` fork's search-lab adapter is a
+credible base for a semantic code-search adapter under `ARCHITECTURE.md` §9.
+
+- **Comparison:** the fork's adapter (BM25 + vector RRF, revision-aware
+  source spans) against `codesearch` 1.1.31+628, the tool agents use today.
+- **Corpus:** zod `5ff9566`, the same corpus as the Fleet CPG experiments.
+- **Oracle:** queries are generated from JSDoc comments, and the
+  comments are blanked out of the indexed copy.
+- **Success measure:** Recall@10, with a non-inferiority margin of 0.05.
+
+Facts established while drafting:
+
+- The adapter has no code index producer. The host must supply chunks,
+  vectors and the query embedding. The treatment therefore includes a pinned
+  producer (CPG definition spans, MiniLM). The comparison is system against
+  system, not engine against engine.
+- No pushed fork commit contains search-lab source-span support. The spec
+  pins an unpushed local commit as provisional, and that blocks the ready
+  gate.
+- `fixtures/generate.py` produces **72 qualifying queries**, which clears
+  the 50-query gate. Its output is the same across runs. 80 of the 178
+  JSDoc-bearing declarations are dropped because v3 and v4 share their text.
+
+Spec: [#77](https://github.com/cercova-studios/swe-term/issues/77).
+
 ## 2. Harness mechanism-hypothesis research
 
 Three research packets under `docs/research/papers/` reached `synthesis:
