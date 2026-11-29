@@ -665,6 +665,36 @@ simplicity, with mean test pass rates between 84.1% and 86.6%.
 [Reuse and workaround audits](https://gabeorlanski.github.io/posts/slop-moves-up/#agents-skip-what-the-library-already-does) ·
 [LibraryDesignBench, Table 1](https://arxiv.org/pdf/2609.36730v1#page=7)
 
+**Additional insights from the video discussion.** Gabriel Orlanski, Dex
+Horthy, and Vaibhav Gupta discuss engineering practices and evaluation ideas in
+[AI Can Write Code. But Can It Build GOOD Software?](https://youtu.be/3WSxv4vzLhM),
+published 2026-11-25.
+
+- **Reveal requirements one at a time.** Keep the working code between checkpoints
+  and withhold the next requirement. This tests whether the agent recognizes
+  when the current change warrants consolidating repeated logic and whether
+  earlier behavior survives. [Staged refactoring, 10:47](https://youtu.be/3WSxv4vzLhM?t=647)
+- **Keep regression checks about observable behavior.** Assertions about private
+  layout or incidental call order can penalize an equivalent refactor. Preserve
+  checks for call order when ordering itself is part of the contract.
+  [Implementation-coupled tests, 32:12](https://youtu.be/3WSxv4vzLhM?t=1932)
+- **Make errors actionable for the caller.** A generic CSV rejection leaves the
+  caller searching the input for the problem. Check whether diagnostics identify
+  the failing operation and, when known and safe to expose, the input location.
+  [Diagnostic example, 23:48](https://youtu.be/3WSxv4vzLhM?t=1428)
+- **Try runnable examples with a fresh consumer.** Observe whether it finds the
+  intended call and uses it without rebuilding domain logic. LibraryDesignBench
+  tested examples together with consumer-first sketches and fresh-agent trials,
+  so the measured effect applies to the bundle.
+  [Example workflow, 17:46](https://youtu.be/3WSxv4vzLhM?t=1066) ·
+  [LibraryDesignBench method](https://arxiv.org/pdf/2609.36730v1#page=9)
+- **Compare review feedback with an unaided baseline.** The episode proposes
+  giving agents lint findings for a repair pass. A swe-term evaluation could
+  hold the model, tasks, and budget fixed and add feedback in one condition.
+  Compare new behavior, earlier regressions, reuse, and cost. The episode
+  reports no result for this comparison.
+  [Feedback proposal, 29:29](https://youtu.be/3WSxv4vzLhM?t=1769)
+
 **Implication for swe-term evaluation.** A follow-up task could give a fresh
 agent an existing consumer and one changed requirement. Run the original and
 new behavior checks, then inspect copied domain logic or fallback paths.
