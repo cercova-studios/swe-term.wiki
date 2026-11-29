@@ -636,6 +636,46 @@ with page- or line-level citations. The repository keeps swe-term's decisions.
 - **Limit:** the library is local to one machine. Repository claims keep
   public citations (paper URLs, upstream commits) so they do not depend on it.
 
+### 3.5 Library reuse and regression across changes (2026-11-28)
+
+**Status — external research.** These findings inform how swe-term might
+evaluate agent-authored changes. The benchmarks have not been reproduced in
+swe-term.
+
+**Preserve earlier behavior as requirements change.** In the SlopCodeBench
+runs reported by Orlanski, familiar AST-rule hits fell across three model
+families, while complexity concentration moved in different directions. The
+best run passed 32 of 196 Python checkpoints when each checkpoint also had to
+pass its carried-forward regression tests. In one case, a copied route formatter
+dropped an existing edge-case guard and broke a previously passing test. The
+runs vary in model, harness, prompt, and reasoning settings. [Slop Is Moving Up
+the Stack](https://gabeorlanski.github.io/posts/slop-moves-up/#the-bad) ·
+[Checkpoint results](https://gabeorlanski.github.io/posts/slop-moves-up/#solve-rates-keep-climbing) ·
+[Route example](https://gabeorlanski.github.io/posts/slop-moves-up/#duplicated-route-output)
+
+**Inspect the operation the caller rebuilt.** In a first-attempt audit with
+one problem per library task, 73–100% of available solutions per minimally
+prompted model rewrote at least one operation the supplied library supported.
+In a separate comparison with the same three implementers and prompt,
+workarounds for broken or ill-fitting operations appeared in 40% of solutions
+using agent-written libraries and 27% using mature production libraries.
+The audits used model-assigned labels. The paper’s broader evaluation found
+that most of the difference between library setups came from downstream
+simplicity, with mean test pass rates between 84.1% and 86.6%.
+[Reuse and workaround audits](https://gabeorlanski.github.io/posts/slop-moves-up/#agents-skip-what-the-library-already-does) ·
+[LibraryDesignBench, Table 1](https://arxiv.org/pdf/2609.36730v1#page=7)
+
+**Implication for swe-term evaluation.** A follow-up task could give a fresh
+agent an existing consumer and one changed requirement. Run the original and
+new behavior checks, then inspect copied domain logic or fallback paths.
+Check whether the existing interface already handles the case, whether the
+agent could reasonably find it, and what the caller sees when it fails.
+This would extend first-task correctness and simplicity with evidence about
+change over time. It fits the project’s practice of keeping component
+outcomes visible alongside aggregate scores.
+[Architecture §11](https://github.com/cercova-studios/swe-term/blob/46438ecf8388cad29b942be3ab590d5fcc4831f3/ARCHITECTURE.md#11-verification-and-operations) ·
+[Related erosion-metrics research](Papers-erosion-metrics-synthesis)
+
 ## Full citation list
 
 | Paper | HF Papers link | Disposition | Topic packet |
