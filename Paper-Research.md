@@ -3,6 +3,13 @@
 Discovery packets from the [paper-discovery workflow](https://github.com/cercova-studios/swe-term/blob/dev/.agents/skills/swe-term-paper-discovery/SKILL.md).
 Each packet has a search plan, one note per paper, and a synthesis with the disposition.
 
+## Erosion metrics for an archgraph–CPG convergence
+
+- [Synthesis](https://github.com/cercova-studios/swe-term/wiki/Papers-erosion-metrics-synthesis)
+- [Search plan](https://github.com/cercova-studios/swe-term/wiki/Papers-erosion-metrics-search-plan)
+- [Note 2603-24755](https://github.com/cercova-studios/swe-term/wiki/Papers-erosion-metrics-Note-2603-24755)
+- [Note 2605-02741](https://github.com/cercova-studios/swe-term/wiki/Papers-erosion-metrics-Note-2605-02741)
+
 ## Evidence-gated lifecycle claims
 
 - [Synthesis](https://github.com/cercova-studios/swe-term/wiki/Papers-evidence-gated-lifecycle-synthesis)
