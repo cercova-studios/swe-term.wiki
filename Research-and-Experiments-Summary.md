@@ -765,6 +765,34 @@ the bounded dispatcher. Compare it with the direct CLI using the same frozen
 checkout. Keep Linux FUSE and virtio-fs optional and evaluate them only when
 file semantics help a specific workload. [Pilot backlog](https://github.com/cercova-studios/swe-term/issues/48/artifacts/1)
 
+### 3.8 BAML standing benchmark and migration candidate (2026-12-05)
+
+**Status:** planned. Go remains the default. No paired benchmark or
+cross-runtime handoff has run.
+
+Boundary reported faster execution of a recorded loop between BAML 0.25.2
+and 0.26.0. That comparison excludes startup and model calls. The same release
+changed CLI behavior. Use pinned comparisons to track both runtime gains and
+maintenance cost as BAML matures.
+[BAML 0.26.0 release and measurements](https://boundaryml.com/blog/baml-0.26.0) ·
+[Versioned BAML CLI catalog](https://developer.boundaryml.com/cli)
+
+Start with one headless workload after the [Go self-edit baseline](https://github.com/cercova-studios/swe-term/issues/40/artifacts/1).
+Share the dispatcher and independent verifier to measure the loop at equal
+authority. Compare old and new BAML on frozen inputs against a pinned Go
+reference, then compare separately with current Go. Keep offline correctness
+and resource measurements separate from paired live task outcomes. Use the
+existing preregistration and evidence workflow.
+
+A full migration requires separate evidence that BAML can own approval,
+confinement, effect observation, recovery, and receipts under the same
+contracts. Rehearse a settled Go → BAML → Go handoff and verify continuation,
+evidence identity, and rollback. Require those checks and an explicit
+architecture decision before changing the default.
+[Roadmap](https://github.com/cercova-studios/swe-term/issues/47/artifacts/1) ·
+[Experiment portfolio](https://github.com/cercova-studios/swe-term/issues/38/artifacts/1) ·
+[Migration checklist](https://github.com/cercova-studios/swe-term/issues/48/artifacts/1)
+
 ## Full citation list
 
 | Paper | HF Papers link | Disposition | Topic packet |
