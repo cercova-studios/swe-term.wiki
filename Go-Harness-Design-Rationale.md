@@ -12,6 +12,15 @@ Archived from [`dev` at `fb57d48`](https://github.com/cercova-studios/swe-term/b
 
 ## Philosophy
 
+**Current delivery direction (2026-12-05).** Start with a compact model-facing
+surface and runtime-owned execution and evidence. Use one bounded shell,
+model-managed working context, and a small resource meter. Make larger tool
+outputs, traces, and optional tools available on demand. The first target is a
+verified change to swe-term in an isolated checkout, followed by the
+agent-authored extension pilot. The later implementation sketches record
+earlier proposals. Use the [current roadmap](https://github.com/cercova-studios/swe-term/issues/47) for sequencing and
+the [research digest](https://github.com/cercova-studios/swe-term/wiki/Research-and-Experiments-Summary#36-minimal-harness-primitives-2026-12-05) for evidence.
+
 The cheapest, fastest, and most reliable component is the one that does not exist.
 
 **Harness** is a minimal, composable agent framework in Go. It takes the layered modularity of pi-mono — `pi-ai → pi-agent-core → pi-coding-agent → pi-tui` — and reframes it as a single, zero-dependency core that everything else plugs into.

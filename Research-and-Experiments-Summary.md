@@ -706,6 +706,38 @@ outcomes visible alongside aggregate scores.
 [Architecture §11](https://github.com/cercova-studios/swe-term/blob/46438ecf8388cad29b942be3ab590d5fcc4831f3/ARCHITECTURE.md#11-verification-and-operations) ·
 [Related erosion-metrics research](Papers-erosion-metrics-synthesis)
 
+### 3.6 Minimal harness primitives (2026-12-05)
+
+**Status:** external evidence and delivery rationale. Local results are pending.
+
+FreeHand reports better scores and lower costs for the frontier configurations
+it tested. Lower-tier models did better with their first-party harnesses on
+its Terminal-Bench 4 comparison. Its component study separates the cost effect
+of model-managed context from the larger cost of adding a full prompt and tool
+bundle. The experiments ran in isolated environments.
+[FreeHand preprint](https://arxiv.org/abs/2612.02442) ·
+[Component study](https://arxiv.org/html/2612.02442v1#A5)
+
+HarnessTax finds substantial cost differences with the same model. Repeated
+instructions and tool definitions dominate many short-task differences, while
+retained history becomes expensive on long runs. A tested output cap cut cost
+14–26% in two configurations, with no detectable success difference. Earlier
+compaction slowed the tested long runs, and Pi lost some runs to request-size
+limits or a hung process. These public benchmarks leave interactive use,
+safety, and local transfer open.
+[HarnessTax preprint](https://arxiv.org/abs/2612.05657) ·
+[Output and compaction studies](https://arxiv.org/pdf/2612.05657#page=10)
+
+The [delivery roadmap](https://github.com/cercova-studios/swe-term/issues/47)
+starts with the bounded [self-edit baseline](https://github.com/cercova-studios/swe-term/issues/40).
+Show a compact resource meter. Give the model control over disposable working
+context and retain source-bound evidence in the runtime. Use short previews for
+tool output and let the model fetch full artifacts. Keep ArchGraph advisory
+during editing. Compare optional aids against verified completion, cost, and
+failure causes. A BAML pilot belongs in the optional extension lane after the
+Go baseline can expose equivalent diagnostics. Keep OS execution controls and
+independent verification fixed across comparisons.
+
 ## Full citation list
 
 | Paper | HF Papers link | Disposition | Topic packet |
