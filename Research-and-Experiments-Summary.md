@@ -738,6 +738,33 @@ failure causes. A BAML pilot belongs in the optional extension lane after the
 Go baseline can expose equivalent diagnostics. Keep OS execution controls and
 independent verification fixed across comparisons.
 
+### 3.7 mcpfs and shell access to capabilities (2026-12-05)
+
+**Status:** source review at mcpfs revision `48b359f5`. The swe-term pilot and a
+Linux mount trial remain unrun.
+
+mcpfs makes MCP discovery, resource reads, and tool invocation available
+through the shell. Reading a tool script reveals its description and schemas.
+Executing it invokes the remote tool. Resource reads keep the same bytes for
+the lifetime of an open handle. Borrow on-demand schema inspection and stable
+saved results for swe-term's shell interface. The planned tool result already
+carries an artifact handle for omitted output.
+[mcpfs files and names](https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/README.md#files-and-names) ·
+[Resource read implementation](https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/vfs/src/lib.rs#L321-L367)
+
+The mount runs on Linux. A process executing mounted tools can act with the
+backend's credentials. A timeout or failure to buffer a result can happen
+after the server has acted. Keep authorization, effect checks, and journal
+records in swe-term's dispatcher. Preserve a distinct outcome when execution
+may have occurred without a saved result.
+[mcpfs virtio-fs setup](https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/README.md#serve-a-virtio-fs-share) ·
+[Invocation behavior](https://github.com/openai/mcpfs/blob/48b359f59fb58b7d679594d42dadaa205fd2e62c/README.md#invocation-abi)
+
+The [roadmap](https://github.com/cercova-studios/swe-term/issues/47) puts one read-only ArchGraph stdio pilot after
+the bounded dispatcher. Compare it with the direct CLI using the same frozen
+checkout. Keep Linux FUSE and virtio-fs optional and evaluate them only when
+file semantics help a specific workload. [Pilot backlog](https://github.com/cercova-studios/swe-term/issues/48/artifacts/1)
+
 ## Full citation list
 
 | Paper | HF Papers link | Disposition | Topic packet |
