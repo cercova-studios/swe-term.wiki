@@ -72,6 +72,31 @@ construction, and adds a task scheduler (2,368 lines) whose generality swe-term
 does not need for a single-session loop. Port the contracts.
 
 
+### December 2026 recovery takeaways for swe-term
+
+Pi's small tool catalog and extension seam let the model compose capabilities
+without carrying an entire tool suite in every request. Keep the bounded shell
+as the first swe-term primitive. Keep ArchGraph advisory and callable when
+needed. The model may manage working context while the runtime owns control
+and verification records.
+[Pi coding agent](https://github.com/earendil-works/pi/tree/main/packages/coding-agent) ·
+[Pi sessions](https://docs.pi.dev/latest/sessions)
+
+Pi Durable persists tool intent before execution. An interrupted call reruns
+only under an explicit replay-safe policy, and external effects need their own
+idempotency. Its current documentation allows deferred persistence for partial
+answers and streaming tool output. Treat the earlier summary's
+commit-before-show rule as a requirement for durable transitions. Live progress
+can disappear after a crash.
+[Pi Durable tool replay](https://github.com/earendil-works/pi/blob/main/packages/durable/README.md#tools) ·
+[Deferred persistence](https://github.com/earendil-works/pi/blob/main/packages/durable/README.md#your-own-state)
+
+The first [self-edit slice](https://github.com/cercova-studios/swe-term/issues/40) should recover a replay-safe
+read, surface an uncertain shell effect as `interrupted`, and redeliver a
+persisted result without re-running it. The [roadmap](https://github.com/cercova-studios/swe-term/issues/47)
+keeps this serial and single-owner. The deterministic loop fixture covers the
+tool exchange and edit. The restart journeys remain unverified.
+
 ### Verdict Changes in the 2026-10-10 Refresh
 | Verdict | Change | Evidence |
 |---------|--------|----------|
