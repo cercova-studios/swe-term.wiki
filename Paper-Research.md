@@ -32,3 +32,10 @@ Each packet has a search plan, one note per paper, and a synthesis with the disp
 - [Note 2503-18666](https://github.com/cercova-studios/swe-term/wiki/Papers-temporal-journal-monitor-Note-2503-18666)
 - [Note 2504-11703](https://github.com/cercova-studios/swe-term/wiki/Papers-temporal-journal-monitor-Note-2504-11703)
 - [Note 2512-23738](https://github.com/cercova-studios/swe-term/wiki/Papers-temporal-journal-monitor-Note-2512-23738)
+
+## Dependency expansion in code search
+
+- [Synthesis](Papers-dependency-expansion-synthesis)
+- [Search plan](Papers-dependency-expansion-search-plan)
+- [DBCooker demonstration](Papers-dependency-expansion-Note-2612-13739)
+- [Static reference expansion](Papers-dependency-expansion-Note-2604-06231)
