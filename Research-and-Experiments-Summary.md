@@ -872,3 +872,7 @@ no general extractor ranking or architecture acceptance follows from this run.
 ## December 15, 2026 · Independent search questions
 
 [Experiment 107](Search-107-routing) tied exact and full routing at 4/40 primary and 17/40 challenge. The ranker produced 29 empty primary previews. Keep local expansion and test initial retrieval separately. The [106 miss audit](Search-106-misses) distinguishes absent evidence, later eligible calls, split evidence and visible declarations with hidden bodies.
+
+## December 15, 2026 · Search client access
+
+[Experiment 108](https://github.com/cercova-studios/swe-term/issues/108/artifacts/3) checked 12 search routes in fresh offline profiles. Pi invoked FFF and Semble. Claude Code listed three servers. Startup or approval blocked seven other routes. Count discovery and successful calls separately. Pi also returned two same-file hits on a page limited to one, so test byte bounds independently of page size. No replacement decision follows.
