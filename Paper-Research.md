@@ -39,3 +39,9 @@ Each packet has a search plan, one note per paper, and a synthesis with the disp
 - [Search plan](Papers-dependency-expansion-search-plan)
 - [DBCooker demonstration](Papers-dependency-expansion-Note-2612-13739)
 - [Static reference expansion](Papers-dependency-expansion-Note-2604-06231)
+
+## Query-aware dependency expansion
+
+- [Synthesis](Papers-query-aware-synthesis)
+- [Search plan](Papers-query-aware-search-plan)
+- [RANGER transfer](Papers-query-aware-Note-2509-25257)

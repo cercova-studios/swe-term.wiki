@@ -862,3 +862,7 @@ and the corrected result is 7/7. Fixtures were inspected during development,
 not held out. The extraction fixes passed 52 Rust tests, with four initial new
 journeys failing on the old implementation. Raw results remain unpromoted;
 no general extractor ranking or architecture acceptance follows from this run.
+
+## December 14, 2026 · Code search follow-up selection
+
+[Experiment 105](https://github.com/cercova-studios/swe-term/issues/105) completed 40 pairs and 30 additional timing rounds. Nine gains, four losses and 27 ties gave a descriptive paired sign p of 0.267. Cross-file coverage rose from 1 to 8 of 20, while local coverage fell from 13 to 11. This offline two-repository pilot failed its local guard. The [next question](Papers-query-aware-synthesis) is whether the wording justifies following a resolved call. Agent accuracy, live backend latency and tool replacement remain untested here.
