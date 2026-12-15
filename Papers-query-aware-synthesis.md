@@ -22,4 +22,6 @@ All three strategies missed 17 questions. Choosing between these two destination
 
 Each question counted once. Thirty additional rounds measured follow-up selection and rendering only. The paired sign tests gave p = 0.125 against local and p = 0.500 against unconditional expansion. The author knew the rule and each language had one repository. This offline pilot measures evidence visibility. It leaves agent accuracy and live search latency open.
 
-For human review, compare exact-name-only routing with the full rule and both baselines on fresh repositories. Use independently written questions with implicit targets, misleading names, keyword-only requests and negated cues. Reserve the observed questions for development.
+## December 15 follow-up
+
+[Independent comparison](Search-107-routing) found identical evidence outcomes for both rules. The initial ranker produced 29 empty primary previews. The [17 earlier misses](Search-106-misses) also show cases where the caller was visible and the first eligible edge was unhelpful. Separate initial retrieval from call selection. Keep observed questions for development.

@@ -868,3 +868,7 @@ no general extractor ranking or architecture acceptance follows from this run.
 [Experiment 105](https://github.com/cercova-studios/swe-term/issues/105) completed 40 pairs and 30 additional timing rounds. Nine gains, four losses and 27 ties gave a descriptive paired sign p of 0.267. Cross-file coverage rose from 1 to 8 of 20, while local coverage fell from 13 to 11. This offline two-repository pilot failed its local guard.
 
 [Experiment 106](Papers-query-aware-synthesis) covered 23 of 40 fresh questions versus 19 for local and 21 for unconditional expansion. It retained every success from both baselines. All four gains over local named the target. Keep the local default pending human review and independent replication. Agent accuracy, live backend latency and tool replacement remain untested here.
+
+## December 15, 2026 · Independent search questions
+
+[Experiment 107](Search-107-routing) tied exact and full routing at 4/40 primary and 17/40 challenge. The ranker produced 29 empty primary previews. Keep local expansion and test initial retrieval separately. The [106 miss audit](Search-106-misses) distinguishes absent evidence, later eligible calls, split evidence and visible declarations with hidden bodies.
